@@ -96,7 +96,7 @@ logsent analyze <archivo> --format auth --output json
 
 ## Hoja de ruta
 
-- [ ] Estructura del proyecto y configuración de CMake
+- [x] Estructura del proyecto y configuración de CMake
 - [ ] Etapa de entrada: lectura de archivo
 - [ ] Interpretación de `auth.log`
 - [ ] Almacenamiento en memoria con índices básicos
