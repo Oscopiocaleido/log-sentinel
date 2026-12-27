@@ -5,7 +5,7 @@
 
 namespace logsentinel::core {
 
-    struct Rawline{
+    struct RawLine{
         std::size_t line_number{0};
         std::string line{};
     };
